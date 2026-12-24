@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Setup | Nexilo ERP</title>
+<link rel="icon" href="assets/images/nexilo-brand.webp">
+<link rel="stylesheet" href="assets/css/dashboard.css">
+<link rel="stylesheet" href="assets/css/enterprise.css">
+</head>
+<body data-page="master-document-setup">
+<aside id="sidebar" aria-label="ERP navigation"><div id="brand"></div><div id="navSearch"></div><nav id="nav"></nav><div id="sideFooter"></div></aside>
+<div id="mobileShade" class="hide"></div>
+<main id="appMain">
+<header id="enterpriseHeader"></header>
+<div id="workspace"><div id="topbar"></div><div id="scope"></div>
+<!-- Page-specific content. Shared renderer mounts the appropriate dashboard or register below.
+     To customize this page independently, add markup inside the page-custom template.
+     An empty template keeps the standard renderer. -->
+<template id="page-custom"></template>
+<div id="content"></div></div>
+</main>
+<div id="overlay" class="overlay hide" role="presentation"><div id="dialog" class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"></div></div>
+<div id="toast" class="toast hide" role="status"></div>
+<script src="assets/js/navigation.js"></script>
+<script>const PAGE = {
+  "id": "master-document-setup",
+  "title": "Document Setup",
+  "module": "masters",
+  "kind": "register",
+  "icon": "invoice",
+  "source": "document-setup",
+  "breadcrumbs": [
+    "Masters",
+    "General",
+    "Document Setup"
+  ]
+};</script>
+<script src="assets/js/dashboard.js"></script>
+<script src="assets/js/registers.js"></script>
+<script src="assets/js/shell.js"></script>
+</body></html>
